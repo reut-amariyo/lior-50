@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Funnel Playbook by Lior Pozin</title>
+<meta name="description" content="7 rules that turn users into paying customers. Free, from Lior Pozin.">
+<meta property="og:title" content="The Funnel Playbook: 7 rules that turn users into paying customers">
+<meta property="og:description" content="Lior Pozin: the 7 rules his funnel shares with the biggest funnels in the world, and the psychology behind each one.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600&display=swap">
+<style>
+  :root{
+    --bg:#E9E7E3; --surface:#F5F3EF; --ink:#1F1F1F; --ink-2:#5C5A56;
+    --line:#9A9791; --line-soft:#CFCCC6; --sand:#C9A97A; --sand-ink:#7A5A2E;
+    --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    --sans:"Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#161616; --surface:#1F1F1F; --ink:#F5F3EF; --ink-2:#B5B1AA;
+      --line:#5C5A56; --line-soft:#33312E; --sand:#D9C3A5; --sand-ink:#D9C3A5;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#161616; --surface:#1F1F1F; --ink:#F5F3EF; --ink-2:#B5B1AA;
+    --line:#5C5A56; --line-soft:#33312E; --sand:#D9C3A5; --sand-ink:#D9C3A5;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:15px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:820px;margin:0 auto;padding-block:40px 64px;padding-inline:16px}
+  a{color:inherit}
+  a:focus-visible,button:focus-visible{outline:2px solid var(--sand);outline-offset:3px}
+  .eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-2);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+  h1{font-family:var(--mono);font-weight:700;font-size:clamp(28px,5vw,42px);line-height:1.1;margin:18px 0 14px;text-wrap:balance;letter-spacing:-.01em}
+  .lede{max-width:60ch;font-size:16px;margin:0}
+  .lede p{margin:0 0 10px}
+  .author{display:grid;grid-template-columns:72px 1fr auto;gap:18px;align-items:center;border:1px solid var(--ink);background:var(--surface);padding:16px;margin-top:24px}
+  .author-pic{width:72px;height:72px;object-fit:cover;display:block;border:1px solid var(--sand)}
+  .author-name{font-weight:600;font-size:17px}
+  .author-known{color:var(--ink-2);font-size:14px;margin-top:2px;max-width:52ch}
+  .btn{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;border:1px solid var(--ink);padding:10px 14px;white-space:nowrap;background:transparent;color:var(--ink);display:inline-block;cursor:pointer}
+  .btn:hover{background:var(--ink);color:var(--bg)}
+  .btn.solid{background:var(--ink);color:var(--bg)}
+  .btn.solid:hover{background:var(--sand);border-color:var(--sand);color:#1F1F1F}
+  section.block{border:1px solid var(--line);background:var(--surface);margin-top:24px}
+  .block-head{padding:14px 18px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;gap:12px;align-items:baseline;flex-wrap:wrap}
+  .block-head h2{font-family:var(--mono);font-size:18px;margin:0;font-weight:700}
+  .block-head .note{font-family:var(--mono);font-size:12px;color:var(--ink-2)}
+  ol.steps{margin:0;padding:14px 18px 16px 40px}
+  ol.steps li{margin:6px 0}
+  .path{font-family:var(--mono);font-size:13px;background:var(--bg);padding:1px 6px;border:1px solid var(--line-soft)}
+  .skill{display:grid;grid-template-columns:44px 1fr auto;gap:14px;padding:18px;border-top:1px solid var(--line-soft);align-items:start}
+  .skill:first-of-type{border-top:0}
+  .skill .idx{font-family:var(--mono);font-size:12px;color:var(--ink-2);padding-top:4px}
+  .skill h3{font-family:var(--mono);font-size:20px;margin:0;font-weight:700}
+  .skill .by{font-family:var(--mono);font-size:12px;color:var(--ink-2);margin-top:2px}
+  .skill .by.mine{color:var(--sand-ink)}
+  .skill p{margin:8px 0 0;max-width:58ch}
+  .skill .when{font-family:var(--mono);font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--sand-ink);margin-top:10px}
+  .skill .actions{display:flex;flex-direction:column;gap:8px;align-items:stretch}
+  .skill .actions .btn{text-align:center}
+  .first{margin:14px 18px 0;padding:10px 12px;border:1px solid var(--sand);background:var(--bg);font-size:14px}
+  .first b{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sand-ink);margin-right:6px}
+  .claude-code{padding:14px 18px 18px;border-top:1px solid var(--line-soft);font-size:14px;color:var(--ink-2)}
+  pre{font-family:var(--mono);font-size:13px;background:var(--bg);border:1px solid var(--line-soft);padding:10px 12px;overflow-x:auto;margin:8px 0 0;color:var(--ink)}
+  footer{margin-top:36px;font-size:13px;color:var(--ink-2);max-width:64ch}
+  footer p{margin:0 0 8px}
+  @media (max-width:600px){
+    .author{grid-template-columns:56px 1fr}
+    .author-pic{width:56px;height:56px}
+    .author .btn{grid-column:1 / -1;text-align:center}
+    .skill{grid-template-columns:1fr}
+    .skill .idx{display:none}
+    .skill .actions{flex-direction:row}
+    .skill .actions .btn{flex:1}
+  }
+  @media (prefers-reduced-motion:no-preference){ .btn{transition:background .15s,color .15s} }
+
+  table.map{width:100%;border-collapse:collapse;font-size:14px}
+  table.map th,table.map td{text-align:left;padding:10px 18px;border-top:1px solid var(--line-soft);vertical-align:top}
+  table.map th{font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-2);border-top:0}
+  table.map td:first-child{font-family:var(--mono);color:var(--ink-2);width:48px}
+  table.map td:nth-child(2){font-weight:600}
+  .rule{display:grid;grid-template-columns:44px 1fr;gap:14px;padding:20px 18px;border-top:1px solid var(--line-soft)}
+  .rule:first-of-type{border-top:0}
+  .rule .idx{font-family:var(--mono);font-size:12px;color:var(--ink-2);padding-top:5px}
+  .rule h3{font-family:var(--mono);font-size:20px;margin:0;font-weight:700}
+  .rule p{margin:8px 0 0;max-width:62ch}
+  .why,.check{margin-top:12px;padding:10px 12px;font-size:14px;max-width:62ch}
+  .why{border-left:3px solid var(--sand);background:var(--bg)}
+  .check{border:1px dashed var(--line)}
+  .why b,.check b{display:block;font-family:var(--mono);font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:var(--sand-ink);margin-bottom:4px}
+  .first{margin-bottom:16px}
+  .body{padding:14px 18px 18px}
+  .body p{margin:0 0 8px;max-width:62ch}
+  .body .test{font-family:var(--mono);font-size:16px;font-weight:700;margin-top:12px}
+  .closing{margin-top:32px;text-align:center}
+  .closing .quote{font-family:var(--mono);font-size:clamp(20px,3.5vw,26px);font-weight:700;margin:0 0 18px;text-wrap:balance}
+  footer{margin-top:36px;font-size:13px;color:var(--ink-2);text-align:center;font-family:var(--mono)}
+  @media (max-width:560px){.author{grid-template-columns:56px 1fr}.author .btn{grid-column:1/-1;text-align:center}.author-pic{width:56px;height:56px}table.map th:nth-child(3),table.map td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="eyebrow"><span>Lior Pozin · The Funnel Playbook</span><span>Free · 10 min read</span></div>
+  <h1>The Funnel Playbook: 7 rules that turn users into paying customers</h1>
+  <div class="lede">
+    <p>In B2C, nobody from your team gets on a call with your customer. The funnel is the only salesperson they ever meet.</p>
+    <p>I've built funnels for 10 years. Millions of people have gone through ours. These are the 7 rules our funnel shares with the biggest funnels in the world, and the psychology behind each one.</p>
+  </div>
+
+  <section class="author" aria-label="Lior Pozin">
+    <img class="author-pic" src="data:image/jpeg;base64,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" alt="Lior Pozin" width="80" height="80">
+    <div>
+      <div class="author-name">Lior Pozin</div>
+      <div class="author-known">CEO &amp; Co-Founder of AutoDS, acquired by Fiverr. Co-founder of Build Your Store. Builds B2C funnels for a living.</div>
+    </div>
+    <a class="btn solid" href="https://www.linkedin.com/in/liorpozin/" target="_blank" rel="noopener">Follow Lior</a>
+  </section>
+
+  <section class="block" aria-labelledby="map">
+    <div class="block-head"><h2 id="map">The 7 rules on one page</h2><span class="note">Read this first</span></div>
+    <table class="map">
+      <thead><tr><th>#</th><th>The rule</th><th>Why it works</th></tr></thead>
+      <tbody>
+        <tr><td>01</td><td>The first screen is a question</td><td>People stop for what is about them</td></tr>
+        <tr><td>02</td><td>Never more than 4 questions in a row</td><td>Give before you ask again</td></tr>
+        <tr><td>03</td><td>Every answer gets used later</td><td>Being heard keeps people going</td></tr>
+        <tr><td>04</td><td>Give a diagnosis with a name</td><td>A label feels like being understood</td></tr>
+        <tr><td>05</td><td>A date only on what you control</td><td>A specific date feels real</td></tr>
+        <tr><td>06</td><td>Let them build before the price</td><td>People value what they made</td></tr>
+        <tr><td>07</td><td>Ask for the email last</td><td>After the value, the email is delivery</td></tr>
+      </tbody>
+    </table>
+    <div class="first"><b>Behind all 7</b>Small yes, then a bigger yes. People stay consistent with what they already said. By the offer screen, they've said yes about 15 times, and every yes was to themselves.</div>
+  </section>
+
+  <section class="block" aria-labelledby="rules">
+    <div class="block-head"><h2 id="rules">The rules</h2><span class="note">Each one: the rule, the psychology, how to check yours</span></div>
+
+    <div class="rule">
+      <div class="idx">01</div>
+      <div>
+        <h3>The first screen is a question</h3>
+        <p>And it repeats the exact word from the ad. If the ad said "store", the first screen says "store". Same word, same promise.</p>
+        <div class="why"><b>Why it works</b>People stop for what they recognize. The repeated word tells them they're in the right place. A question makes the page about them, and the first answer is the first small yes.</div>
+        <div class="check"><b>Check yours</b>Open your ad and your first screen side by side. Is the main word the same? Is the first screen asking, or selling?</div>
+      </div>
+    </div>
+
+    <div class="rule">
+      <div class="idx">02</div>
+      <div>
+        <h3>Never more than 4 questions in a row</h3>
+        <p>After 4 questions, give something back. A tip, a result, a preview of what they're building. Then ask again.</p>
+        <div class="why"><b>Why it works</b>Every question costs the user a little effort. When they get something back, the effort feels worth it, and they want to return the favor by answering the next one.</div>
+        <div class="check"><b>Check yours</b>Count the questions in a row in your funnel. Where is the longest stretch without a give-back? That's usually where people leave.</div>
+      </div>
+    </div>
+
+    <div class="rule">
+      <div class="idx">03</div>
+      <div>
+        <h3>Every answer gets used later</h3>
+        <p>If you ask it, show it again: in the diagnosis, in the result, in the offer. If you never use an answer, cut the question.</p>
+        <div class="why"><b>Why it works</b>When people see their own answers come back, they feel heard. A question that leads nowhere feels like a form, and forms get abandoned.</div>
+        <div class="check"><b>Check yours</b>List every question in your funnel. Next to each one, write the screen where the answer shows up again. Any empty line is a question to delete.</div>
+      </div>
+    </div>
+
+    <div class="rule">
+      <div class="idx">04</div>
+      <div>
+        <h3>Give people a diagnosis with a name</h3>
+        <p>After the questions, tell them what they are. A short name for their situation, built from their own answers.</p>
+        <div class="why"><b>Why it works</b>A label feels like being understood. Once someone feels understood, they trust the solution that comes next, and they keep going.</div>
+        <div class="check"><b>Check yours</b>Does your funnel ever tell users something about themselves? If the answers only go into your database, the user gets nothing back.</div>
+      </div>
+    </div>
+
+    <div class="rule">
+      <div class="idx">05</div>
+      <div>
+        <h3>Put a date only on what you control</h3>
+        <p>"Your store is ready tonight" beats "get started fast". A date turns a promise into a plan. Only date what is yours to deliver. Never put a date on income.</p>
+        <div class="why"><b>Why it works</b>A specific time feels real and close. A vague promise sounds like every other ad. The honest limit keeps the trust: one broken date and the whole funnel looks fake.</div>
+        <div class="check"><b>Check yours</b>Find every promise in your funnel. Can you turn it into a date? Is any date one you can't keep?</div>
+      </div>
+    </div>
+
+    <div class="rule">
+      <div class="idx">06</div>
+      <div>
+        <h3>Let them build before they see a price</h3>
+        <p>Let users name it, pick the design, make choices. By the time the price shows up, it already feels like theirs.</p>
+        <div class="why"><b>Why it works</b>People value what they made. Something they built with their own choices feels worth more than the same thing handed to them, so paying for it feels like keeping it.</div>
+        <div class="check"><b>Check yours</b>What has the user made by the time they see your price? If the answer is nothing, move one building step before the offer.</div>
+      </div>
+    </div>
+
+    <div class="rule">
+      <div class="idx">07</div>
+      <div>
+        <h3>Ask for the email last</h3>
+        <p>Skip "sign up". Ask "where should we send it?" after they've built something worth sending.</p>
+        <div class="why"><b>Why it works</b>Asked first, an email is a toll. Asked after the value, it's delivery. People give it to keep what they made.</div>
+        <div class="check"><b>Check yours</b>Where does your email field sit? If it's on screen one, try it after the first result and compare.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="above">
+    <div class="block-head"><h2 id="above">One rule above all 7</h2></div>
+    <div class="body">
+      <p>Honest versions only. A real timer. A real code. Real numbers.</p>
+      <p>Short, too. Ours run 15 to 20 screens.</p>
+      <p class="test">My test for every screen: would I be comfortable if the customer saw exactly how it works? If not, it doesn't ship.</p>
+    </div>
+  </section>
+
+  <section class="block" aria-labelledby="audit">
+    <div class="block-head"><h2 id="audit">Your 15-minute funnel check</h2><span class="note">Do it on your phone, as a customer</span></div>
+    <ol class="steps">
+      <li>Does screen one ask a question, using the ad's exact word?</li>
+      <li>Is there a give-back after every 4 questions at most?</li>
+      <li>Does every answer show up again later?</li>
+      <li>Does the user get a named diagnosis?</li>
+      <li>Is every promise a date you control, and none about income?</li>
+      <li>Has the user built something before the price?</li>
+      <li>Is the email the last thing you ask for?</li>
+    </ol>
+    <div class="first"><b>Last check</b>Would you be comfortable if the customer saw exactly how every screen works?</div>
+  </section>
+
+  <section class="closing">
+    <p class="quote">A good funnel is a conversation that ends with an offer.</p>
+    <a class="btn solid" href="https://www.linkedin.com/in/liorpozin/" target="_blank" rel="noopener">Follow Lior for the next one</a>
+  </section>
+
+  <footer>Lior Pozin · follow.liorpozin.com</footer>
+</main>
+</body>
+</html>
